@@ -1,5 +1,5 @@
 import React from 'react';
-import '../Styles/SGInfoCards.css';
+import '../Styles/SgInfoCards.css';
 
 export default function SGInfoCards() {
   return (

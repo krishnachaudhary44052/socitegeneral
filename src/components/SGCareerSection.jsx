@@ -1,5 +1,5 @@
 import React from 'react';
-import '../Styles/SGCareerSection.css';
+import '../Styles/SgCareerSection.css';
 
 export default function SGCareerSection() {
   return (

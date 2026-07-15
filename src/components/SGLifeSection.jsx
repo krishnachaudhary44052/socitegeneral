@@ -1,5 +1,5 @@
 import React from 'react';
-import '../Styles/SGLifeSection.css';
+import '../Styles/SgLifeSection.css';
 
 export default function SGLifeSection() {
   return (
