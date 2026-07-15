@@ -1,0 +1,203 @@
+/* --- Core Page Matrix Styles --- */
+.sg-life-root {
+  width: 100%;
+  background-color: #111111; /* Absolute solid theme matching previous modules */
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #ffffff;
+}
+
+.sg-life-main-wrapper {
+  width: 100%;
+  padding: 60px 40px 80px 40px;
+  box-sizing: border-box;
+}
+
+.sg-life-page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Breadcrumbs Track --- */
+.sg-life-breadcrumbs {
+  font-size: 14.5px;
+  color: #9ca3af;
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+
+.crumb-divider {
+  margin: 0 10px;
+  color: #6b7280;
+}
+
+.active-crumb {
+  color: #ffffff;
+}
+
+/* --- Main Accent Headers --- */
+.sg-life-page-title {
+  font-size: 46px;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0 0 16px 0;
+  letter-spacing: -0.5px;
+}
+
+.sg-life-red-bar {
+  width: 250px;
+  height: 5px;
+  background-color: #e60000;
+  margin-bottom: 44px;
+}
+
+/* --- Content Blocks --- */
+.sg-life-intro-block p {
+  font-size: 18px;
+  line-height: 1.65;
+  color: #e5e7eb;
+  margin: 0 0 50px 0;
+  max-width: 1100px;
+}
+
+.sg-life-media-section {
+  margin-bottom: 60px;
+  width: 100%;
+}
+
+.sg-life-section-heading {
+  font-size: 32px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 28px 0;
+  letter-spacing: -0.5px;
+}
+
+/* --- Videos Flex Grid Systems --- */
+.sg-life-video-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.sg-video-card {
+  width: 100%;
+  background-color: #000000;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.sg-video-card video {
+  display: block;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+/* --- Image Gallery Matrix Systems --- */
+.sg-life-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.sg-gallery-item {
+  width: 100%;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  background-color: #1a1a1a;
+}
+
+.sg-gallery-item img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.sg-gallery-item:hover img {
+  transform: scale(1.03);
+}
+
+/* --- Responsive Layout Breakpoints --- */
+@media (max-width: 1024px) {
+  .sg-life-page-title { font-size: 38px; }
+  .sg-life-gallery-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .sg-life-main-wrapper { padding: 40px 20px; }
+  .sg-life-video-grid { grid-template-columns: 1fr; gap: 16px; }
+  .sg-life-gallery-grid { grid-template-columns: 1fr; gap: 16px; }
+  .sg-life-section-heading { font-size: 26px; margin-bottom: 18px; }
+}
+/* --- Continue Browsing Action Panel --- */
+.sg-continue-browsing-section {
+  margin-top: 40px;
+  width: 100%;
+  border-top: 1px solid #222222;
+  padding-top: 40px;
+}
+
+.continue-browsing-headline {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 24px 0;
+}
+
+.browsing-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.browsing-nav-card {
+  background-color: #161616; /* Charcoal shaded interactive link card containers */
+  border-radius: 8px;
+  padding: 26px 32px;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+  box-sizing: border-box;
+}
+
+.browsing-nav-card:hover {
+  background-color: #1f1f1f;
+}
+
+.card-left {
+  justify-content: flex-start;
+}
+
+.card-right {
+  justify-content: space-between;
+}
+
+.nav-card-label {
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.nav-card-arrow {
+  font-size: 22px;
+  color: #e60000; /* Distinct red directional arrow vector anchors */
+  font-weight: 700;
+}
+
+.arrow-left {
+  margin-right: 24px;
+}
+
+@media (max-width: 640px) {
+  .browsing-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}

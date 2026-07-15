@@ -1,0 +1,108 @@
+.sg-hero-wrapper {
+  width: 100%;
+  background-color: #111111;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.sg-hero-canvas {
+  position: relative;
+  width: 100%;
+  height: 620px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding-left: 60px;
+  box-sizing: border-box;
+}
+
+.sg-hero-image-overlay-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.sg-hero-bg-media {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%;
+}
+
+.sg-floating-info-card {
+  position: relative;
+  z-index: 10;
+  background-color: rgba(17, 17, 17, 0.95);
+  border-radius: 20px;
+  padding: 40px 50px 45px 40px;
+  width: 100%;
+  max-width: 480px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+  box-sizing: border-box;
+}
+
+.sg-hero-heading {
+  font-size: 32px;
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.25;
+  letter-spacing: -0.2px;
+  margin-bottom: 24px;
+}
+
+.sg-title-accent-underline {
+  width: 220px;
+  height: 4px;
+  background-color: #e60000;
+}
+
+.sg-description-footer-bar {
+  width: 100%;
+  background-color: #111111;
+  padding: 30px 40px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.sg-desc-text {
+  font-size: 16.5px;
+  color: #e5e7eb;
+  font-weight: 400;
+  letter-spacing: 0.1px;
+  margin: 0;
+}
+
+/* Responsive Viewports */
+@media (max-width: 1024px) {
+  .sg-hero-canvas {
+    height: 500px;
+    padding-left: 30px;
+  }
+  .sg-floating-info-card {
+    max-width: 420px;
+    padding: 30px;
+  }
+  .sg-hero-heading {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 640px) {
+  .sg-hero-canvas {
+    height: auto;
+    min-height: 440px;
+    padding: 40px 20px;
+    display: flex;
+    align-items: flex-end;
+  }
+  .sg-floating-info-card {
+    max-width: 100%;
+    margin-top: 180px;
+  }
+  .sg-desc-text {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+}

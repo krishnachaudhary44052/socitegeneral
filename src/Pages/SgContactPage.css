@@ -1,0 +1,214 @@
+/* --- Core Page Theme Structure --- */
+.sg-contact-root {
+  width: 100%;
+  background-color: #111111; /* Corporate Solid Dark Theme Matrix */
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #ffffff;
+}
+
+.sg-contact-main-wrapper {
+  width: 100%;
+  padding: 60px 40px 80px 40px;
+  box-sizing: border-box;
+}
+
+.sg-contact-page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Breadcrumbs Navigation --- */
+.sg-contact-breadcrumbs {
+  font-size: 14.5px;
+  color: #9ca3af;
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+
+.crumb-divider {
+  margin: 0 10px;
+  color: #6b7280;
+}
+
+.active-crumb {
+  color: #ffffff;
+}
+
+/* --- Title Graphics --- */
+.sg-contact-page-title {
+  font-size: 46px;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0 0 16px 0;
+  letter-spacing: -0.5px;
+}
+
+.sg-contact-red-bar {
+  width: 130px;
+  height: 5px;
+  background-color: #e60000;
+  margin-bottom: 48px;
+}
+
+/* --- Typography Content Titles --- */
+.sg-contact-sub-heading {
+  font-size: 36px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 24px 0;
+  letter-spacing: -0.5px;
+}
+
+.sg-contact-sub-heading.text-large {
+  font-size: 34px;
+  margin-top: 40px;
+  margin-bottom: 28px;
+}
+
+/* --- Journalist Pill Input Shape --- */
+.sg-journalist-btn-wrapper {
+  margin-bottom: 24px;
+}
+
+.sg-journalist-pill-btn {
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+  border-radius: 24px;
+  padding: 12px 28px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.sg-journalist-pill-btn:hover {
+  background-color: #ffffff;
+  color: #111111;
+}
+
+/* --- Office Info Cards Block Structure (High Fidelity White Layout) --- */
+.sg-office-info-card {
+  background-color: #ffffff;
+  color: #111111;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  max-width: 960px;
+}
+
+.sg-office-info-card.margin-top-card {
+  margin-top: 28px;
+}
+
+.sg-card-region-title {
+  font-size: 28px;
+  font-weight: 800;
+  margin: 0 0 28px 0;
+  color: #000000;
+  letter-spacing: -0.3px;
+}
+
+.sg-office-branch-block {
+  padding-bottom: 12px;
+}
+
+.sg-office-branch-block.border-top-split {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 28px;
+  margin-top: 24px;
+}
+
+.sg-branch-legal-name {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 16px 0;
+  color: #111111;
+}
+
+.sg-branch-address-text {
+  font-size: 16.5px;
+  line-height: 1.6;
+  color: #374151;
+  margin: 0;
+}
+
+.sg-contact-highlight {
+  display: block;
+  margin-top: 10px;
+  font-weight: 500;
+  color: #111111;
+}
+
+/* --- Continue Browsing System Layout --- */
+.sg-continue-browsing-section {
+  margin-top: 60px;
+  width: 100%;
+  border-top: 1px solid #222222;
+  padding-top: 40px;
+}
+
+.continue-browsing-headline {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 24px 0;
+}
+
+.browsing-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  max-width: 960px;
+}
+
+.browsing-nav-card {
+  background-color: #161616;
+  border-radius: 8px;
+  padding: 26px 32px;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+  box-sizing: border-box;
+}
+
+.browsing-nav-card:hover {
+  background-color: #1f1f1f;
+}
+
+.card-left {
+  justify-content: flex-start;
+}
+
+.card-right {
+  justify-content: space-between;
+}
+
+.nav-card-label {
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.nav-card-arrow {
+  font-size: 22px;
+  color: #e60000;
+  font-weight: 700;
+}
+
+.arrow-left {
+  margin-right: 24px;
+}
+
+/* --- Viewport Responsiveness --- */
+@media (max-width: 768px) {
+  .sg-contact-main-wrapper { padding: 40px 20px; }
+  .sg-contact-sub-heading { font-size: 28px; }
+  .sg-office-info-card { padding: 24px; }
+  .sg-card-region-title { font-size: 24px; }
+  .sg-branch-legal-name { font-size: 18px; }
+  .browsing-cards-grid { grid-template-columns: 1fr; gap: 16px; }
+}

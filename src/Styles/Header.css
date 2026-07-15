@@ -1,0 +1,244 @@
+/* --- Base Layout Context Frame --- */
+.sg-header-nav {
+  width: 100%;
+  background-color: #111111;
+  border-bottom: 1.5px solid #222222;
+  padding: 20px 40px;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 10000;
+}
+
+.sg-header-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Corporate Split Branding Square Graphic Layouts */
+.sg-logo-area {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.sg-brand-mark {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  flex-direction: column;
+  border: 1.5px solid #ffffff;
+}
+
+.sg-mark-top-red {
+  width: 100%;
+  height: 50%;
+  background-color: #e60000;
+}
+
+.sg-mark-bottom-black {
+  width: 100%;
+  height: 50%;
+  background-color: #111111;
+}
+
+.sg-logo-text-group {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+}
+
+.sg-logo-main {
+  font-size: 20px;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+}
+
+.sg-logo-sub {
+  font-size: 19px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.3px;
+}
+
+/* Menu Toggle Button Framework */
+.sg-hamburger-trigger {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  padding: 6px;
+  min-height: 38px;
+}
+
+.hamburger-line {
+  width: 32px;
+  height: 2.5px;
+  background-color: #ffffff;
+  display: block;
+  border-radius: 4px;
+}
+
+.close-x-icon {
+  font-size: 38px;
+  color: #ffffff;
+  line-height: 1;
+  font-weight: 300;
+}
+
+/* --- OVERLAY WINDOW CORE CANVAS --- */
+.sg-fullscreen-menu-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #111111;
+  z-index: 9999;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+  padding: 130px 60px 40px 60px;
+  box-sizing: border-box;
+}
+
+.sg-fullscreen-menu-overlay.is-visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+.menu-overlay-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.overlay-nav-links {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.overlay-link, .overlay-link-btn {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  font-family: inherit;
+  text-align: left;
+}
+
+.overlay-link.font-bold, .overlay-link-btn.font-bold {
+  font-weight: 700;
+}
+
+.overlay-link:hover, .overlay-link-btn:hover {
+  opacity: 0.8;
+}
+
+.link-arrow-carat {
+  font-size: 14px;
+  margin-left: 10px;
+  color: #ffffff;
+  opacity: 0.9;
+}
+
+/* --- SUB-NAVIGATION LEVEL SYSTEM STYLING --- */
+.submenu-back-trigger-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  color: #cccccc;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.submenu-back-trigger-btn:hover {
+  color: #ffffff;
+}
+
+.submenu-section-headline {
+  font-size: 30px;
+  font-weight: 500;
+  color: #ffffff;
+  margin: 0 0 5px 0;
+  text-decoration: underline;
+  text-underline-offset: 8px;
+  text-decoration-thickness: 2.5px;
+  letter-spacing: -0.5px;
+}
+
+.submenu-items-deck {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 10px;
+}
+
+.submenu-item {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 17.5px;
+  font-weight: 500;
+  width: fit-content;
+  transition: opacity 0.2s ease;
+}
+
+.submenu-item:hover {
+  opacity: 0.75;
+}
+
+/* --- ANIMATIONS ENGINE --- */
+.fade-in-panel {
+  animation: overlayMenuFadeIn 0.22s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+}
+
+@keyframes overlayMenuFadeIn {
+  0% { opacity: 0; transform: translateY(8px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Utilities Search Bar Area Layout */
+.overlay-search-action {
+  margin-top: auto; 
+  border-top: 1px solid #222222;
+  padding-top: 24px;
+  margin-bottom: 20px;
+}
+
+.overlay-search-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #ffffff;
+  cursor: pointer;
+  padding: 4px;
+}
+
+/* --- Responsive Layout Breakers --- */
+@media (max-width: 768px) {
+  .sg-header-nav { padding: 16px 20px; }
+  .sg-fullscreen-menu-overlay { padding: 110px 30px 40px 30px; }
+  .overlay-link, .overlay-link-btn { font-size: 19px; }
+  .submenu-section-headline { font-size: 28px; }
+  .submenu-item { font-size: 16px; }
+}

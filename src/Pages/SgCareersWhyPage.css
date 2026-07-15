@@ -1,0 +1,191 @@
+/* --- Root Scope Context Theme Framework --- */
+.sg-why-root {
+  width: 100%;
+  background-color: #111111; /* Corporate absolute solid dark canvas mapping */
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #ffffff;
+}
+
+.sg-why-main-content {
+  width: 100%;
+  padding: 60px 40px 100px 40px;
+  box-sizing: border-box;
+}
+
+.sg-why-page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Breadcrumbs Link Metrics --- */
+.sg-why-breadcrumbs {
+  font-size: 14px;
+  color: #9ca3af;
+  font-weight: 500;
+  margin-bottom: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.crumb-separator {
+  margin: 0 8px;
+  color: #555555;
+}
+
+.active-crumb {
+  color: #ffffff;
+}
+
+/* --- Hero Layout Graphics --- */
+.sg-why-title {
+  font-size: 44px;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0 0 18px 0;
+  line-height: 1.15;
+  letter-spacing: -0.8px;
+  max-width: 1000px;
+}
+
+.sg-why-red-bar {
+  width: 440px;
+  height: 5px;
+  background-color: #e60000;
+  margin-bottom: 44px;
+}
+
+/* --- Editorial Articles Layout --- */
+.sg-why-article-body {
+  max-width: 1040px;
+}
+
+.sg-why-article-body p {
+  font-size: 17.5px;
+  line-height: 1.65;
+  color: #e5e7eb;
+  margin: 0 0 24px 0;
+  letter-spacing: 0.1px;
+}
+
+/* --- Left Solid Thick Accented Blockquote --- */
+.sg-why-culture-quote {
+  border-left: 3px solid #ffffff; /* Vertical left accent solid white markup bar */
+  margin: 36px 0;
+  padding: 4px 0 4px 28px;
+  font-size: 21px;
+  line-height: 1.5;
+  font-weight: 600;
+  color: #ffffff;
+  letter-spacing: -0.2px;
+  max-width: 840px;
+}
+
+/* --- Action Rounded Button Badge --- */
+.sg-why-action-row {
+  margin-top: 20px;
+  margin-bottom: 40px;
+}
+
+.sg-apply-badge-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background-color: #ffffff;
+  color: #111111;
+  text-decoration: none;
+  font-size: 16.5px;
+  font-weight: 600;
+  padding: 14px 32px;
+  border-radius: 30px; /* Perfectly round boundary pill shape */
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.sg-apply-badge-btn:hover {
+  opacity: 0.95;
+  transform: translateY(-1px);
+}
+
+.sg-badge-link-icon {
+  font-size: 15px;
+}
+
+/* --- Continue Browsing Shared Modules Framework --- */
+.sg-continue-browsing-section {
+  margin-top: 40px;
+  width: 100%;
+  border-top: 1px solid #222222;
+  padding-top: 40px;
+}
+
+.continue-browsing-headline {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 24px 0;
+}
+
+.browsing-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  max-width: 960px;
+}
+
+.browsing-nav-card {
+  background-color: #161616;
+  border-radius: 8px;
+  padding: 26px 32px;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+  box-sizing: border-box;
+}
+
+.browsing-nav-card:hover {
+  background-color: #1f1f1f;
+}
+
+.card-left {
+  justify-content: flex-start;
+}
+
+.card-right {
+  justify-content: space-between;
+}
+
+.nav-card-label {
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.nav-card-arrow {
+  font-size: 22px;
+  color: #e60000;
+  font-weight: 700;
+}
+
+.arrow-left {
+  margin-right: 24px;
+}
+
+/* --- Responsive Layout Breaks --- */
+@media (max-width: 1024px) {
+  .sg-why-title { font-size: 36px; }
+  .sg-why-red-bar { width: 300px; }
+  .sg-why-culture-quote { font-size: 19px; }
+}
+
+@media (max-width: 768px) {
+  .sg-why-main-content { padding: 40px 20px 60px 20px; }
+  .sg-why-title { font-size: 28px; }
+  .sg-why-red-bar { width: 100%; max-width: 240px; }
+  .sg-why-article-body p { font-size: 16px; }
+  .sg-why-culture-quote { font-size: 17px; padding-left: 18px; }
+  .browsing-cards-grid { grid-template-columns: 1fr; gap: 16px; }
+}

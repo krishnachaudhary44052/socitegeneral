@@ -1,0 +1,117 @@
+.sg-career-section {
+  width: 100%;
+  background-color: #111111; /* Consistent solid dark theme background */
+  padding: 60px 40px 80px 40px;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.sg-career-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.sg-career-title {
+  font-size: 36px;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0 0 32px 0;
+  letter-spacing: -0.5px;
+}
+
+/* Image bounding canvas node styling */
+.sg-career-image-box {
+  width: 100%;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.25);
+  margin-bottom: 36px;
+}
+
+.sg-career-img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 6.5; /* Keeps consistent rectangular proportion layout */
+  object-fit: cover;
+  display: block;
+}
+
+.sg-career-text-content {
+  max-width: 1140px;
+  margin-bottom: 40px;
+}
+
+.sg-career-description {
+  font-size: 17.5px;
+  line-height: 1.65;
+  color: #e5e7eb;
+  margin: 0;
+  font-weight: 400;
+  letter-spacing: 0.1px;
+}
+
+/* Central alignment container tracks */
+.sg-career-action-row {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.sg-career-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  color: #111111;
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+  padding: 14px 40px;
+  border-radius: 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.sg-career-btn:hover {
+  opacity: 0.95;
+  transform: translateY(-1px);
+}
+
+/* --- Responsive Layout Configurations --- */
+@media (max-width: 1024px) {
+  .sg-career-title {
+    font-size: 30px;
+    margin-bottom: 24px;
+  }
+  .sg-career-description {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 640px) {
+  .sg-career-section {
+    padding: 40px 20px 60px 20px;
+  }
+  .sg-career-image-box {
+    border-radius: 16px;
+    margin-bottom: 24px;
+  }
+  .sg-career-img {
+    aspect-ratio: 16 / 9; /* Fluidly swaps aspect ratio bounds for mobile sizing */
+  }
+  .sg-career-title {
+    font-size: 26px;
+  }
+  .sg-career-description {
+    font-size: 14.5px;
+  }
+  .sg-career-btn {
+    padding: 12px 28px;
+    width: 100%; /* Expands full width responsively on small device frames */
+    box-sizing: border-box;
+    text-align: center;
+  }
+}
