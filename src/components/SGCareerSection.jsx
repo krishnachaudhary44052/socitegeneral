@@ -7,7 +7,7 @@ export default function SGCareerSection() {
       <div className="sg-career-container">
         
         {/* Section Heading */}
-        <h2 className="sg-career-title">Career</h2>
+        <h2 className="sg-career-title">Growing Through Collaboration</h2>
 
         {/* Network / Career Themed Banner Image */}
         <div className="sg-career-image-box">
@@ -21,10 +21,7 @@ export default function SGCareerSection() {
         {/* Content Description Box */}
         <div className="sg-career-text-content">
           <p className="sg-career-description">
-            Societe Generale Global Solution Centre is associated with a 161-year-old legacy and fortitude that 
-            comes from having endured tough times and emerging unscathed. What sets us apart is the clarity 
-            with which we define the roles and responsibilities, as well as the career progression of the 
-            individuals who join us.
+            Strong partnerships are at the heart of everything we do. Together with governments, healthcare institutions, academic organizations, technology partners, and corporate CSR leaders, we are building stronger healthcare systems for the future.
           </p>
         </div>
 

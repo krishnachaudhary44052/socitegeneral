@@ -9,6 +9,8 @@ import './Home.css'
 import SGInfoCards from '../components/SGInfoCards'
 import SGLifeSection from '../components/SGLifeSection'
 import SGCareerSection from '../components/SGCareerSection'
+import SGInitiatives from '../components/SGInitiatives'
+import SGPartners from '../components/SGPartners'
 export default function Home() {
     // const testimonials = [
     //     {
@@ -50,6 +52,9 @@ export default function Home() {
 
 
             <SGCareerSection />
+            <SGPartners/>
+            <SGInitiatives />
+            
             {/* <WhyPartnerFDHS /> */}
             {/* <HeroStats /> */}
             <Footer />

@@ -15,7 +15,7 @@ export default function SGCareersWhyPage() {
           
           {/* ================= BREADCRUMBS ================= */}
           <nav className="sg-why-breadcrumbs" aria-label="Breadcrumb">
-            <span>Societe Generale Global Solution Centre</span>
+            <span>FDHS</span>
             <span className="crumb-separator">/</span>
             <span>Careers</span>
             <span className="crumb-separator">/</span>

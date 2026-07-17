@@ -15,9 +15,9 @@ export default function SGLifePage() {
           
           {/* ================= BREADCRUMBS ================= */}
           <nav className="sg-life-breadcrumbs" aria-label="Breadcrumb">
-            <span>Societe Generale Global Solution Centre</span>
+            <span>FDHS</span>
             <span className="crumb-divider">/</span>
-            <span className="active-crumb">Life at SG GSC INDIA</span>
+            <span className="active-crumb">Life at</span>
           </nav>
 
           {/* ================= MAIN HERO HEADLINE ================= */}

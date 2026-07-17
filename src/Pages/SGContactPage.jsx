@@ -15,7 +15,7 @@ export default function SGContactPage() {
           
           {/* ================= BREADCRUMBS ================= */}
           <nav className="sg-contact-breadcrumbs" aria-label="Breadcrumb">
-            <span>Societe Generale Global Solution Centre</span>
+            <span>FDHS</span>
             <span className="crumb-divider">/</span>
             <span className="active-crumb">Contact</span>
           </nav>
@@ -41,7 +41,8 @@ export default function SGContactPage() {
               <h3 className="sg-card-region-title">Bangalore Offices</h3>
               
               <div className="sg-office-branch-block">
-                <h4 className="sg-branch-legal-name">Societe Generale Global Solution Centre Private Limited</h4>
+                <h4 className="sg-branch-legal-name">Federation of Digital Health Sciences (FDHS)
+</h4>
                 <p className="sg-branch-address-text">
                   Voyager Building - Floors: Ground, 6, 7A, 7B, 8, 10, 11, 12 & 13<br />
                   Victor Building, 2<sup>nd</sup> Floor<br />

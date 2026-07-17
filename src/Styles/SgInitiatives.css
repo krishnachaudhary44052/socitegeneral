@@ -1,0 +1,116 @@
+/* --- Core Module Layout Matrix --- */
+.sg-initiatives-root {
+  width: 100%;
+  background-color: #111111; /* Corporate absolute solid dark canvas mapping */
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #ffffff;
+  padding: 60px 40px;
+  box-sizing: border-box;
+}
+
+.sg-initiatives-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Section Layout Headers --- */
+.sg-initiatives-main-title {
+  font-size: 44px;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0 0 18px 0;
+  letter-spacing: -0.8px;
+}
+
+.sg-initiatives-red-bar {
+  width: 160px;
+  height: 5px;
+  background-color: #e60000; /* Distinct corporate red graphical bar marker */
+  margin-bottom: 54px;
+}
+
+/* --- Premium Grid Track Matrix --- */
+.sg-initiatives-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 50px;
+}
+
+.sg-premium-card-wrapper {
+  background-color: #161616; /* Clean charcoal shaded interactive structural layout cards */
+  border-radius: 8px;
+  padding: 40px 32px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.sg-premium-card-wrapper:hover {
+  background-color: #1f1f1f;
+  transform: translateY(-2px);
+}
+
+.sg-card-headline {
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 16px 0;
+  letter-spacing: -0.3px;
+}
+
+.sg-card-subtext-highlight {
+  font-size: 16.5px;
+  font-weight: 600;
+  color: #ffffff;
+  line-height: 1.4;
+  margin: 0 0 12px 0;
+}
+
+.sg-card-editorial-desc {
+  font-size: 15px;
+  line-height: 1.5;
+  color: #9ca3af; /* Subdued structural text layer metrics */
+  margin: 0;
+}
+
+/* --- Action Rounded Button Badge --- */
+.sg-initiatives-action-row {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.sg-view-all-pill-btn {
+  background-color: #ffffff;
+  color: #111111;
+  border: none;
+  font-size: 16.5px;
+  font-weight: 600;
+  padding: 14px 36px;
+  border-radius: 30px; /* Round pill format matching previous operational structures */
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  transition: opacity 0.2s ease;
+}
+
+.sg-view-all-pill-btn:hover {
+  opacity: 0.95;
+}
+
+/* --- Layout Viewport Constraints --- */
+@media (max-width: 1024px) {
+  .sg-initiatives-main-title { font-size: 36px; }
+  .sg-initiatives-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .sg-initiatives-root { padding: 40px 20px; }
+  .sg-initiatives-main-title { font-size: 28px; }
+  .sg-initiatives-grid { grid-template-columns: 1fr; gap: 16px; margin-bottom: 36px; }
+  .sg-premium-card-wrapper { padding: 32px 24px; }
+}

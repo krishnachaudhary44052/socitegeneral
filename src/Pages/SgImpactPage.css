@@ -1,0 +1,435 @@
+/* --- Root Core Theme Mappings --- */
+.sg-imp-root {
+  width: 100%;
+  background-color: #111111;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #ffffff;
+}
+
+/* --- Hero Image Canvas Frame --- */
+.sg-imp-hero-banner {
+  width: 100%;
+  min-height: 540px;
+  background-image: url('https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=1600');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+}
+
+.sg-imp-hero-overlay {
+  width: 100%;
+  background: linear-gradient(180deg, rgba(17, 17, 17, 0.45) 0%, rgba(17, 17, 17, 0.98) 100%);
+  display: flex;
+  align-items: flex-end;
+  padding: 60px 40px 40px 40px;
+  box-sizing: border-box;
+}
+
+.sg-imp-hero-content {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.sg-imp-breadcrumbs {
+  font-size: 14.5px;
+  color: #cccccc;
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+
+.sg-imp-title {
+  font-size: 46px;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0 0 18px 0;
+  line-height: 1.15;
+  letter-spacing: -0.8px;
+  max-width: 960px;
+}
+
+.sg-imp-red-bar {
+  width: 220px;
+  height: 5px;
+  background-color: #e60000;
+  margin-bottom: 24px;
+}
+
+.sg-imp-hero-copy {
+  font-size: 19px;
+  line-height: 1.6;
+  color: #e5e7eb;
+  max-width: 860px;
+  margin: 0 0 32px 0;
+}
+
+.sg-imp-hero-cta {
+  display: inline-block;
+  background-color: #e60000;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 14px 36px;
+  border-radius: 30px;
+  box-shadow: 0 4px 20px rgba(230, 0, 0, 0.3);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.sg-imp-hero-cta:hover {
+  opacity: 0.95;
+  transform: translateY(-1px);
+}
+
+/* --- Global Layout Wrapper Context --- */
+.sg-imp-main-content {
+  width: 100%;
+  padding: 40px 40px 100px 40px;
+  box-sizing: border-box;
+}
+
+.sg-imp-page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.sg-imp-sub-title {
+  font-size: 34px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 16px 0;
+  letter-spacing: -0.5px;
+}
+
+.sg-imp-sub-title.text-center { text-align: center; }
+
+.sg-imp-section-desc {
+  font-size: 17.5px;
+  color: #9ca3af;
+  margin: 0 0 40px 0;
+  max-width: 840px;
+  line-height: 1.55;
+}
+
+/* --- Four Pillars Track Grid --- */
+.sg-imp-pillars-section {
+  margin-bottom: 60px;
+}
+
+.sg-imp-pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.sg-imp-pillar-card {
+  background-color: #161616;
+  border: 1px solid #222222;
+  border-radius: 8px;
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.sg-imp-pillar-card:hover {
+  background-color: #1f1f1f;
+  transform: translateY(-4px);
+}
+
+.sg-imp-pillar-icon {
+  font-size: 28px;
+  margin-bottom: 18px;
+}
+
+.sg-imp-pillar-headline {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 10px 0;
+}
+
+.sg-imp-pillar-body {
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: #9ca3af;
+  margin: 0;
+}
+
+/* --- Impact Numbers Matrix Block --- */
+.sg-imp-numbers-section {
+  margin-bottom: 70px;
+  border-top: 1px solid #222222;
+  padding-top: 50px;
+}
+
+.sg-imp-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.sg-imp-stat-card {
+  background-color: #161616;
+  border: 1px solid #222222;
+  border-radius: 8px;
+  padding: 28px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.sg-imp-stat-icon-wrap {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.sg-imp-stat-value {
+  font-size: 34px;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 4px;
+  letter-spacing: -0.5px;
+}
+
+.sg-imp-stat-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #9ca3af;
+  line-height: 1.4;
+}
+
+.sg-imp-numbers-footer-note {
+  text-align: center;
+  font-size: 16px;
+  font-style: italic;
+  color: #d1d5db;
+  margin: 0;
+}
+
+/* --- ================================================== --- */
+/* --- GOVERNANCE-STYLED PICTURE CARD SYSTEM IMPLEMENTATION --- */
+/* --- ================================================== --- */
+.sg-imp-stories-section, .sg-imp-resources-section {
+  margin-bottom: 70px;
+  border-top: 1px solid #222222;
+  padding-top: 50px;
+}
+
+.sg-stories-gov-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  margin-bottom: 40px;
+}
+
+.sg-resources-gov-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.sg-gov-style-card {
+  background-color: #161616;
+  border: 1px solid #222222;
+  border-radius: 8px;
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.25s ease, transform 0.25s ease, border-color 0.25s ease;
+}
+
+.sg-gov-style-card:hover {
+  background-color: #1c1c1c;
+  border-color: #333333;
+  transform: translateY(-4px);
+}
+
+.sg-gov-style-card-tag {
+  font-size: 12px;
+  font-weight: 700;
+  color: #e60000;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.sg-gov-style-card-media-frame {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  background-color: #111111;
+  border: 1px solid #282828;
+}
+
+.sg-gov-style-card-inline-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.sg-gov-style-card-body {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.sg-gov-style-card-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 12px 0;
+  letter-spacing: -0.3px;
+}
+
+.sg-gov-style-card-desc {
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: #9ca3af;
+  margin: 0 0 24px 0;
+}
+
+.sg-gov-style-card-footer {
+  margin-top: auto;
+}
+
+.sg-gov-style-card-meta {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #6b7280;
+  border-top: 1px solid #222222;
+  display: block;
+  padding-top: 14px;
+}
+
+.sg-gov-style-card-action-link {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #e60000;
+  text-decoration: none;
+  border-top: 1px solid #222222;
+  display: block;
+  padding-top: 14px;
+}
+
+.sg-stories-center-action {
+  display: flex;
+  justify-content: center;
+}
+
+.sg-stories-global-btn {
+  background-color: #ffffff;
+  color: #111111;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 14px 36px;
+  border-radius: 30px;
+  transition: opacity 0.2s ease;
+}
+
+.sg-stories-global-btn:hover { opacity: 0.95; }
+
+/* --- Operational Field Verification Gallery --- */
+.sg-imp-gallery-section {
+  margin-bottom: 60px;
+  border-top: 1px solid #222222;
+  padding-top: 50px;
+}
+
+.sg-imp-gallery-matrix {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.sg-imp-gallery-frame {
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #222222;
+}
+
+.sg-imp-gallery-element {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.sg-imp-gallery-frame:hover .sg-imp-gallery-element {
+  transform: scale(1.03);
+}
+
+/* --- Continue Browsing Modules --- */
+.sg-continue-browsing-section {
+  width: 100%;
+  border-top: 1px solid #222222;
+  padding-top: 40px;
+}
+
+.continue-browsing-headline {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 24px 0;
+}
+
+.browsing-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.browsing-nav-card {
+  background-color: #161616;
+  border-radius: 8px;
+  padding: 26px 32px;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+  box-sizing: border-box;
+}
+
+.browsing-nav-card:hover { background-color: #1f1f1f; }
+.card-left { justify-content: flex-start; }
+.card-right { justify-content: space-between; }
+.nav-card-label { color: #ffffff; font-size: 17px; font-weight: 600; }
+.nav-card-arrow { font-size: 22px; color: #e60000; font-weight: 700; }
+.arrow-left { margin-right: 24px; }
+
+/* --- Responsive Layout Breakpoints --- */
+@media (max-width: 1100px) {
+  .sg-imp-pillars-grid { grid-template-columns: repeat(2, 1fr); }
+  .sg-imp-stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .sg-stories-gov-grid { grid-template-columns: repeat(2, 1fr); }
+  .sg-resources-gov-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .sg-imp-hero-banner { min-height: 420px; }
+  .sg-imp-hero-overlay { padding: 40px 20px 30px 20px; }
+  .sg-imp-title { font-size: 30px; }
+  .sg-imp-main-content { padding: 40px 20px; }
+  .sg-imp-sub-title { font-size: 28px; }
+  .sg-imp-pillars-grid { grid-template-columns: 1fr; }
+  .sg-imp-stats-grid { grid-template-columns: 1fr; }
+  .sg-stories-gov-grid { grid-template-columns: 1fr; }
+  .sg-resources-gov-grid { grid-template-columns: 1fr; }
+  .sg-imp-gallery-matrix { grid-template-columns: 1fr; }
+  .browsing-cards-grid { grid-template-columns: 1fr; gap: 16px; }
+}

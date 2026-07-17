@@ -1,14 +1,46 @@
-/* --- Root Core Theme Framework Scope --- */
+/* --- Base Layout Context Frame --- */
 .sg-vision-root {
   width: 100%;
-  background-color: #111111; /* Solid corporate absolute dark scheme matrix */
+  background-color: #111111;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   color: #ffffff;
 }
 
+/* --- Added: Premium Background Hero Header Section --- */
+.sg-vision-hero-banner {
+  width: 100%;
+  height: 420px;
+  /* Premium abstract corporate medical architecture asset backdrop */
+  background-image: url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1600');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.sg-vision-hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* Dark dramatic linear mask to maintain high contrast readability */
+  background: linear-gradient(180deg, rgba(17, 17, 17, 0.4) 0%, rgba(17, 17, 17, 0.95) 100%);
+  display: flex;
+  align-items: flex-end;
+  padding: 0 40px;
+  box-sizing: border-box;
+}
+
+.sg-vision-hero-content {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding-bottom: 20px;
+}
+
 .sg-vision-main-content {
   width: 100%;
-  padding: 60px 40px 100px 40px;
+  padding: 40px 40px 100px 40px; /* Reduced top padding since hero blends smoothly */
   box-sizing: border-box;
 }
 
@@ -19,85 +51,130 @@
   flex-direction: column;
 }
 
-/* --- BREADCRUMBS STYLING TRACK --- */
+/* --- Breadcrumbs Track --- */
 .sg-vision-breadcrumbs {
   font-size: 14.5px;
-  color: #9ca3af;
+  color: #cccccc;
   font-weight: 500;
-  margin-bottom: 24px;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
+  margin-bottom: 20px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
 }
 
-.crumb-separator {
-  margin: 0 8px;
-  color: #6b7280;
+.crumb-divider {
+  margin: 0 10px;
+  color: #999999;
 }
 
 .active-crumb {
   color: #ffffff;
 }
 
-/* --- MAIN ACCENT TITLE ROW --- */
+/* --- Main Accent Title Headers --- */
 .sg-vision-title {
-  font-size: 48px;
+  font-size: 52px;
   font-weight: 800;
   color: #ffffff;
   margin: 0 0 16px 0;
   letter-spacing: -0.5px;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
 }
 
 .sg-vision-red-underline {
-  width: 190px;
+  width: 180px;
   height: 5px;
-  background-color: #e60000; /* Identical red tone markup from corporate scheme */
-  margin-bottom: 44px;
+  background-color: #e60000;
+  margin-bottom: 20px;
 }
 
-/* --- TEXT CONTENT AND CUSTOM DASH LIST --- */
-.sg-vision-article-text {
-  max-width: 1080px;
+/* --- Core Mission / Vision Layout Sections --- */
+.sg-purpose-blocks-deck {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  margin-bottom: 60px;
 }
 
-.sg-vision-article-text p {
-  font-size: 17.5px;
-  line-height: 1.65;
+.sg-purpose-card-segment {
+  background-color: #161616;
+  border-radius: 8px;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.sg-purpose-segment-title {
+  font-size: 30px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 20px 0;
+  letter-spacing: -0.3px;
+}
+
+.sg-purpose-segment-title.text-center {
+  margin-bottom: 36px;
+}
+
+.sg-purpose-segment-body {
+  font-size: 18px;
+  line-height: 1.6;
   color: #e5e7eb;
-  margin: 0 0 24px 0;
-  letter-spacing: 0.1px;
+  margin: 0;
 }
 
-.sg-vision-dash-list {
-  list-style: none; /* Strip default round bullet indicators out */
-  padding: 0;
-  margin: 16px 0 0 0;
+/* --- Five Premium Icon Cards Grid Matrix --- */
+.sg-values-display-section {
+  width: 100%;
+  margin-bottom: 60px;
+}
+
+.sg-values-premium-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+.sg-value-icon-card {
+  background-color: #161616;
+  border: 1px solid #222222;
+  border-radius: 8px;
+  padding: 32px 20px;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  align-items: center;
+  text-align: center;
+  box-sizing: border-box;
+  transition: background-color 0.25s ease, transform 0.25s ease;
 }
 
-/* Strict match implementing dash vectors manually before text metrics */
-.sg-vision-dash-list li {
-  font-size: 17.5px;
-  color: #e5e7eb;
-  position: relative;
-  padding-left: 24px;
-  line-height: 1.5;
+.sg-value-icon-card:hover {
+  background-color: #1f1f1f;
+  transform: translateY(-4px);
 }
 
-.sg-vision-dash-list li::before {
-  content: "–";
-  position: absolute;
-  left: 0;
-  top: 0;
-  color: #e5e7eb;
-  font-weight: 600;
+.sg-value-icon-wrapper {
+  width: 60px;
+  height: 60px;
+  background-color: #111111;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
 }
 
-/* --- CONTINUE BROWSING ACTION NAVIGATION --- */
+.sg-value-emoji-glyph {
+  font-size: 26px;
+}
+
+.sg-value-card-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+}
+
+/* --- Continue Browsing Structural Layout --- */
 .sg-continue-browsing-section {
-  margin-top: 60px;
+  margin-top: 20px;
   width: 100%;
   border-top: 1px solid #222222;
   padding-top: 40px;
@@ -114,23 +191,21 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 24px;
-  max-width: 960px;
 }
 
 .browsing-nav-card {
-  background-color: #1a1a1a; /* Soft charcoal highlighted visual anchor boxes */
-  border-radius: 12px;
-  padding: 24px 32px;
+  background-color: #161616;
+  border-radius: 8px;
+  padding: 26px 32px;
   display: flex;
   align-items: center;
   text-decoration: none;
-  transition: background-color 0.2s ease, transform 0.2s ease;
+  transition: background-color 0.2s ease;
   box-sizing: border-box;
 }
 
 .browsing-nav-card:hover {
-  background-color: #222222;
-  transform: translateY(-1px);
+  background-color: #1f1f1f;
 }
 
 .card-left {
@@ -149,36 +224,33 @@
 
 .nav-card-arrow {
   font-size: 22px;
-  color: #e60000; /* Bright red directional navigation vector tokens */
+  color: #e60000;
   font-weight: 700;
 }
 
 .arrow-left {
-  margin-right: 20px;
+  margin-right: 24px;
 }
 
-/* --- High Fidelity Responsive Rules --- */
+/* --- Viewport Layout Constraints --- */
 @media (max-width: 1024px) {
-  .sg-vision-title {
-    font-size: 38px;
-  }
-  .sg-vision-article-text p, .sg-vision-dash-list li {
-    font-size: 16px;
-  }
+  .sg-vision-hero-banner { height: 360px; }
+  .sg-vision-title { font-size: 42px; }
+  .sg-purpose-blocks-deck { grid-template-columns: 1fr; gap: 24px; }
+  .sg-values-premium-grid { grid-template-columns: repeat(3, 1fr); }
 }
 
-@media (max-width: 640px) {
-  .sg-vision-main-content {
-    padding: 40px 20px 60px 20px;
-  }
-  .sg-vision-title {
-    font-size: 32px;
-  }
-  .browsing-cards-grid {
-    grid-template-columns: 1fr; /* Stack vertically on small smartphone viewports */
-    gap: 16px;
-  }
-  .browsing-nav-card {
-    padding: 20px;
-  }
+@media (max-width: 768px) {
+  .sg-vision-hero-banner { height: 300px; }
+  .sg-vision-hero-overlay { padding: 0 20px; }
+  .sg-vision-title { font-size: 32px; }
+  .sg-vision-main-content { padding: 40px 20px; }
+  .sg-purpose-card-segment { padding: 28px 24px; }
+  .sg-purpose-segment-body { font-size: 16px; }
+  .sg-values-premium-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .browsing-cards-grid { grid-template-columns: 1fr; gap: 16px; }
+}
+
+@media (max-width: 480px) {
+  .sg-values-premium-grid { grid-template-columns: 1fr; }
 }

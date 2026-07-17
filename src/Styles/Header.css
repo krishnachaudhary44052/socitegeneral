@@ -3,7 +3,8 @@
   width: 100%;
   background-color: #111111;
   border-bottom: 1.5px solid #222222;
-  padding: 20px 40px;
+  /* Reduced padding to allow the logo to expand vertically */
+  padding: 10px 40px;
   box-sizing: border-box;
   position: relative;
   z-index: 10000;
@@ -15,56 +16,24 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  height: 60px; /* Established explicit height for inner elements */
 }
 
-/* Corporate Split Branding Square Graphic Layouts */
-.sg-logo-area {
+/* --- Fixed Logo Image Container Layout --- */
+.sg-logo-image-container {
   display: flex;
   align-items: center;
-  gap: 14px;
+  height: 100px; /* Spans full height of the 60px header container */
 }
 
-.sg-brand-mark {
-  width: 38px;
-  height: 38px;
-  display: flex;
-  flex-direction: column;
-  border: 1.5px solid #ffffff;
+.sg-corporate-logo-img {
+  height: 100%; /* Scales image up to 54px high so it looks bold and clean */
+  width: auto;
+  object-fit: contain;
+  display: block;
 }
 
-.sg-mark-top-red {
-  width: 100%;
-  height: 50%;
-  background-color: #e60000;
-}
-
-.sg-mark-bottom-black {
-  width: 100%;
-  height: 50%;
-  background-color: #111111;
-}
-
-.sg-logo-text-group {
-  display: flex;
-  flex-direction: column;
-  line-height: 1.05;
-}
-
-.sg-logo-main {
-  font-size: 20px;
-  font-weight: 800;
-  color: #ffffff;
-  letter-spacing: 0.5px;
-}
-
-.sg-logo-sub {
-  font-size: 19px;
-  font-weight: 700;
-  color: #ffffff;
-  letter-spacing: 0.3px;
-}
-
-/* Menu Toggle Button Framework */
+/* --- Menu Toggle Button Framework --- */
 .sg-hamburger-trigger {
   background: none;
   border: none;
@@ -100,8 +69,8 @@
   width: 100vw;
   height: 100vh;
   background-color: #111111;
-  z-index: 9999;
-  opacity: 0;
+  z-index: 10000;
+  opacity: 1;
   visibility: hidden;
   transition: opacity 0.25s ease, visibility 0.25s ease;
   padding: 130px 60px 40px 60px;
@@ -236,7 +205,8 @@
 
 /* --- Responsive Layout Breakers --- */
 @media (max-width: 768px) {
-  .sg-header-nav { padding: 16px 20px; }
+  .sg-header-nav { padding: 10px 20px; }
+  .sg-header-container { height: 50px; }
   .sg-fullscreen-menu-overlay { padding: 110px 30px 40px 30px; }
   .overlay-link, .overlay-link-btn { font-size: 19px; }
   .submenu-section-headline { font-size: 28px; }

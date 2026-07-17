@@ -40,13 +40,8 @@ export default function SGHeader() {
           
           {/* Corporate Branding Logo */}
           <Link to="/" className="sg-logo-area" onClick={() => setIsMenuOpen(false)} style={{ textDecoration: 'none' }}>
-            <div className="sg-brand-mark">
-              <div className="sg-mark-top-red"></div>
-              <div className="sg-mark-bottom-black"></div>
-            </div>
-            <div className="sg-logo-text-group">
-              <span className="sg-logo-main">SOCIETE</span>
-              <span className="sg-logo-sub">GENERALE</span>
+            <div className="sg-logo-image-container">
+              <img src="/Images/logo.png" alt="Societe Generale Logo" className="sg-corporate-logo-img" />
             </div>
           </Link>
 
@@ -91,14 +86,14 @@ export default function SGHeader() {
                 Our Services <span className="link-arrow-carat">❯</span>
               </button>
               <button onClick={() => navigateToPanel('philanthropy')} className="overlay-link-btn font-bold">
-                Corporate philanthropy <span className="link-arrow-carat">❯</span>
+                Executive & Management <span className="link-arrow-carat">❯</span>
               </button>
               <button onClick={() => navigateToPanel('careers')} className="overlay-link-btn font-bold">
-                Careers <span className="link-arrow-carat">❯</span>
+                Our Partners <span className="link-arrow-carat">❯</span>
               </button>
-              <a href="/SGLifePage" onClick={toggleMenu} className="overlay-link font-bold">
+              {/* <a href="/SGLifePage" onClick={toggleMenu} className="overlay-link font-bold">
                 Life at SG GSC INDIA
-              </a>
+              </a> */}
               <a href="/SGContactPage" onClick={toggleMenu} className="overlay-link font-bold">
                 Contact
               </a>
@@ -111,14 +106,14 @@ export default function SGHeader() {
               <h2 className="submenu-section-headline">About us</h2>
               <nav className="submenu-items-deck">
                 <Link to="/SGVisionPage" onClick={toggleMenu} className="submenu-item">Our Vision</Link>
-                <a href="#people" onClick={toggleMenu} className="submenu-item">Our People</a>
-                <a href="#management" onClick={toggleMenu} className="submenu-item">Our Management Team</a>
-                <a href="#values" onClick={toggleMenu} className="submenu-item">Our Values</a>
+                <a href="/SGLeadershipPage" onClick={toggleMenu} className="submenu-item">LeadershipPage</a>
+                <a href="/SGGovernancePage" onClick={toggleMenu} className="submenu-item">governance & transparency</a>
+                {/* <a href="#values" onClick={toggleMenu} className="submenu-item">Our Values</a>
                 <a href="#board" onClick={toggleMenu} className="submenu-item">Board of Directors</a>
                 <a href="#ethics" onClick={toggleMenu} className="submenu-item">Ethics & Governance</a>
                 <a href="#sg-india" onClick={toggleMenu} className="submenu-item">Societe Generale in India</a>
                 <a href="#sg-group" onClick={toggleMenu} className="submenu-item">Societe Generale Group</a>
-                <a href="#awards" onClick={toggleMenu} className="submenu-item">Awards and recognition</a>
+                <a href="#awards" onClick={toggleMenu} className="submenu-item">Awards and recognition</a> */}
               </nav>
             </div>
           )}
@@ -128,8 +123,8 @@ export default function SGHeader() {
             <div className="fade-in-panel">
               <h2 className="submenu-section-headline">Our Services</h2>
               <nav className="submenu-items-deck">
-                <a href="#it" onClick={toggleMenu} className="submenu-item">Information Technology</a>
-                <a href="#ims" onClick={toggleMenu} className="submenu-item">Infrastructure Management Services</a>
+                <a href="/SGProgrammesPage" onClick={toggleMenu} className="submenu-item">Our Projects</a>
+                <a href="/SGImpactPage" onClick={toggleMenu} className="submenu-item">Impact</a>
               </nav>
             </div>
           )}
@@ -137,13 +132,13 @@ export default function SGHeader() {
           {/* ----- LEVEL 2: CORPORATE PHILANTHROPY NESTED LINKS ----- */}
           {currentPanel === 'philanthropy' && (
             <div className="fade-in-panel">
-              <h2 className="submenu-section-headline">Corporate philanthropy</h2>
+              <h2 className="submenu-section-headline">Executive & Management</h2>
               <nav className="submenu-items-deck">
-                <a href="#csr-mission" onClick={toggleMenu} className="submenu-item">Our CSR Mission</a>
-                <a href="#csr-members" onClick={toggleMenu} className="submenu-item">CSR Committee Members</a>
+                <a href="/SGInsightsPage" onClick={toggleMenu} className="submenu-item">Insights</a>
+                {/* <a href="#csr-members" onClick={toggleMenu} className="submenu-item">CSR Committee Members</a>
                 <a href="#csr-impact" onClick={toggleMenu} className="submenu-item">Our Impact</a>
                 <a href="#citizenship" onClick={toggleMenu} className="submenu-item">Citizenship commitment</a>
-                <a href="#csr-policy" onClick={toggleMenu} className="submenu-item">CSR Policy</a>
+                <a href="#csr-policy" onClick={toggleMenu} className="submenu-item">CSR Policy</a> */}
               </nav>
             </div>
           )}
@@ -153,7 +148,7 @@ export default function SGHeader() {
             <div className="fade-in-panel">
               <h2 className="submenu-section-headline">Careers</h2>
               <nav className="submenu-items-deck">
-                <a href="/SGCareersWhyPage" onClick={toggleMenu} className="submenu-item">Why Societe Generale Global Solution Centre</a>
+                <a href="/SGPartnerPage" onClick={toggleMenu} className="submenu-item">Our Partners</a>
               </nav>
             </div>
           )}

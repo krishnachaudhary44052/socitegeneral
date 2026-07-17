@@ -7,7 +7,7 @@ export default function SGLifeSection() {
       <div className="sg-life-container">
         
         {/* Section Heading Title */}
-        <h2 className="sg-life-title">Life at SG GSC India</h2>
+        <h2 className="sg-life-title">Let's Build Better Healthcare Together.</h2>
 
         {/* High-Quality Office Workspace Asset Box */}
         <div className="sg-life-image-box">
@@ -21,16 +21,13 @@ export default function SGLifeSection() {
         {/* Explanatory Core Summary Block */}
         <div className="sg-life-text-content">
           <p className="sg-life-description">
-            At SG Global Solution Centre we wish to combine the stability and confidence of a large firm , 
-            with the agility and vitality of a nimble one: where are best people are focused on creating 
-            winning strategies that add new value to our customers and new business models that provide a 
-            competitive advantage.
+            Whether you're a government agency, healthcare institution, CSR partner, or academic organization, we're ready to collaborate on programmes that create measurable healthcare impact.
           </p>
         </div>
 
         {/* Centered Read More Pill Controller */}
         <div className="sg-life-action-row">
-          <a href="#read-more-life" className="sg-life-btn">Read more</a>
+          <a href="#read-more-life" className="sg-life-btn">Connect With Us</a>
         </div>
 
       </div>
