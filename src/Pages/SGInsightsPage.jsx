@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import './sgInsightsPage.css';
+import './SgInsightsPage.css';
 import SGHeader from '../components/Header';
 import SGFooter from '../components/Footer';
 
