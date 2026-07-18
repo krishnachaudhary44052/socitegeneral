@@ -188,9 +188,9 @@
   background-color: #222222;
 }
 
-.img-rath { background-image: url('https://images.unsplash.com/photo-1516549655169-df83a0774514?w=600'); }
-.img-excel { background-image: url('https://images.unsplash.com/photo-1581056704415-a44e4f9da090?w=600'); }
-.img-bliss { background-image: url('https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?w=600'); }
+.img-rath { background-image: url('/Images/garibrath.png'); }
+.img-excel { background-image: url('/Images/medexcelhub.jpg'); }
+.img-bliss { background-image: url('/Images/tuhitubliss.png'); }
 
 .sg-flagship-info-box {
   width: 65%;
